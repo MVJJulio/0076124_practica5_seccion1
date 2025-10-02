@@ -1,1 +1,4 @@
 # 0076124_practica5_seccion1
+1. ¿Qué significa className en React? className es el atributo que se utiliza en lugar de class para asignar clases de estilo a los elementos. Esto se debe a que la palabra class ya está reservada en JavaScript para la definición de clases, por lo tanto React usa className para evitar conflictos.
+2. ¿Las props tienen un límite? no existe un límite de props en React pero por buenas practicas es mejor mantenerlos pocos
+3. ¿Quién define las props? Son definidas por el componente padre, que es el encargado de pasar valores a los hijos. El hijo solo las recibe como parámetros y no puede modificarlas.
